@@ -49,7 +49,7 @@
   function hydrateOptionalProfileFields() {
     const { email, linkedinUrl, education } = data.profile;
 
-    if (email && contactLinksContainer) {
+    if (email && contactLinksContainer && !document.getElementById('link-email')) {
       const emailRow = document.createElement('a');
       emailRow.className = 'contact-link-row';
       emailRow.href = `mailto:${email}`;
@@ -61,7 +61,7 @@
       contactLinksContainer.prepend(emailRow);
     }
 
-    if (linkedinUrl && contactLinksContainer) {
+    if (linkedinUrl && contactLinksContainer && !document.getElementById('link-linkedin')) {
       const liRow = document.createElement('a');
       liRow.className = 'contact-link-row';
       liRow.href = linkedinUrl;
