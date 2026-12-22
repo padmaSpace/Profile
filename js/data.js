@@ -1,22 +1,22 @@
 /**
  * Padma — Portfolio Content & Structured Data
  * ------------------------------------------------------------
- * Edit this file to update contact details, bio, case studies,
- * experience highlights, skills, certifications, or field notes.
+ * Grounded directly in Padma's real resume experience at NTT DATA Inc.
+ * Edit this file to add email, LinkedIn, education, or update projects/skills.
  */
 
 window.PORTFOLIO_DATA = {
   profile: {
     name: "Padma",
-    role: "ETL & Data Integration Engineer",
+    role: "Information Technology Analyst",
     location: "Bengaluru, India",
-    availability: "Open to ETL, Data Integration & SQL Engineering roles",
+    availability: "Open to SQL, ETL, Alteryx & Production Support roles",
     githubUrl: "https://github.com/padmaSpace",
     githubHandle: "@padmaSpace",
     // Add your email & LinkedIn URL below whenever you're ready:
     email: "",
     linkedinUrl: "",
-    education: null // e.g. { degree: "B.E. / B.Tech", institution: "...", period: "..." }
+    education: null // e.g. { degree: "B.Sc / B.Tech", institution: "...", period: "..." }
   },
 
   caseStudies: [
@@ -25,27 +25,28 @@ window.PORTFOLIO_DATA = {
       index: "01",
       client: "BCBSNC · NTT DATA Inc.",
       period: "01/2026 – Present",
-      title: "Multi-Source Workflow Automation & Reporting Pipeline",
+      title: "Alteryx Workflow Automation & Reporting Support",
       shortSummary:
-        "Automated recurring manual data preparation in Alteryx Designer, consolidating database tables and external files into validated reporting datasets.",
+        "Built automated workflows in Alteryx Designer to reduce manual data work, merging database extracts and external files into validated reporting datasets.",
       image: "assets/case-alteryx.jpg",
       imageAlt:
-        "Editorial technical illustration of multi-source data streams converging through filtration stages into a consolidated reporting table",
+        "Editorial illustration showing multiple data sources passing through cleansing steps into a single reporting table",
       tags: ["Alteryx Designer", "DbVisualizer", "SQL", "Data Validation"],
       context:
-        "Business reporting teams relied on repetitive manual extracts from enterprise databases and external flat files, creating reconciliation overhead and risking inconsistent downstream figures.",
+        "Recurring business reports required pulling data from databases and external files manually. The goal was to automate these steps in Alteryx Designer, clean and combine the data reliably, and check data accuracy before reporting.",
       pipeline: [
-        { step: "01 · Extract", label: "Enterprise DBs & External Files" },
-        { step: "02 · Cleanse", label: "Alteryx Filter & Standardization" },
-        { step: "03 · Merge", label: "Multi-Source Consolidation" },
-        { step: "04 · Validate", label: "Quality Checks & Exception Logs" }
+        { step: "Step 01", label: "Extract from DBs & External Files" },
+        { step: "Step 02", label: "Cleanse, Filter & Transform" },
+        { step: "Step 03", label: "Merge into Consolidated Data" },
+        { step: "Step 04", label: "Quality Checks & SQL Review" }
       ],
       contributions: [
-        "Engineered repeatable Alteryx Designer workflows that eliminated manual spreadsheet preparation across recurring reporting cycles.",
-        "Extracted and unified records from relational databases alongside external business files into single consolidated datasets.",
-        "Built structured data cleansing, filtering, and transformation layers with explicit quality gates and exception-handling paths.",
-        "Executed ad-hoc and verification SQL queries in DbVisualizer to audit record counts and edge-case anomalies.",
-        "Authored clear workflow documentation and process runbooks to streamline handoffs and long-term maintenance."
+        "Developed automated workflows in Alteryx Designer to reduce repetitive manual data processing.",
+        "Extracted data from databases and external files to support regular business reporting.",
+        "Cleaned, filtered, and transformed records using Alteryx tools.",
+        "Combined data from multiple sources to create consolidated datasets.",
+        "Checked data accuracy using quality checks and exception handling, and verified database records with SQL queries in DbVisualizer.",
+        "Documented workflow logic and process steps for maintenance and team handovers."
       ]
     },
     {
@@ -53,27 +54,28 @@ window.PORTFOLIO_DATA = {
       index: "02",
       client: "AvMed · NTT DATA Inc.",
       period: "02/2023 – 12/2025",
-      title: "End-to-End ETL Orchestration & SQL Performance Tuning",
+      title: "SQL Development, ETL Job Monitoring & Production Support",
       shortSummary:
-        "Optimized production SQL workloads, stored procedures, and Automic-scheduled ETL jobs while maintaining audit-ready documentation and access governance.",
+        "Wrote and tuned SQL queries, stored procedures, and views, monitored automated ETL jobs with Automic, and supported daily and weekend production operations.",
       image: "assets/case-sql-tuning.jpg",
       imageAlt:
-        "Editorial technical illustration of precision concentric scheduling rings intersecting relational tables and index bars",
-      tags: ["SQL Optimization", "Automic Automation", "SSIS", "Governance"],
+        "Editorial illustration representing scheduled batch jobs and structured database tables",
+      tags: ["SQL", "Automic", "ETL", "Production Support"],
       context:
-        "Healthcare operations depended on timely authorizations, referrals, and reporting across multiple environments where slow-running queries or stalled ETL jobs directly impacted downstream users.",
+        "Supported day-to-day database workloads, scheduled ETL jobs, and user requests across multiple environments—helping keep authorizations, referrals, and reporting running smoothly with minimal disruption.",
       pipeline: [
-        { step: "01 · Schedule", label: "Automic Job Orchestration" },
-        { step: "02 · Transform", label: "Stored Procs, Views & ETL" },
-        { step: "03 · Tune", label: "Execution Plans & Index Audits" },
-        { step: "04 · Govern", label: "Validation & Access Compliance" }
+        { step: "Step 01", label: "Monitor Automated ETL Jobs" },
+        { step: "Step 02", label: "Write & Tune SQL / Stored Procs" },
+        { step: "Step 03", label: "Resolve User & Batch Issues" },
+        { step: "Step 04", label: "Document & Manage Access" }
       ],
       contributions: [
-        "Designed and optimized complex SQL queries, stored procedures, views, and reporting workflows across non-prod and production environments.",
-        "Partnered with ETL teams to develop, schedule, and monitor end-to-end automated data workflows from source ingestion to production loads.",
-        "Diagnosed bottleneck queries and slow batch jobs by analyzing execution plans, restructuring joins, and refining database indexes.",
-        "Served as primary point of contact for authorization, referral, and application data incidents across daily and weekend production support.",
-        "Managed database and SharePoint access controls in line with security governance policies and contributed to P2 planning, execution, and monitoring."
+        "Wrote and optimized SQL queries, stored procedures, views, and reporting workflows across multiple environments.",
+        "Worked alongside ETL teams to build and monitor end-to-end automated data job workflows.",
+        "Served as a primary point of contact for users facing authorization, referral, or application-related issues.",
+        "Performed daily and weekend job monitoring, validation checks, and production troubleshooting.",
+        "Investigated slow-running queries and jobs by checking execution plans and improving indexes and query structure.",
+        "Maintained technical documentation, managed database and SharePoint access permissions, and supported P2 project planning and tracking."
       ]
     },
     {
@@ -81,134 +83,134 @@ window.PORTFOLIO_DATA = {
       index: "03",
       client: "Owens and Minor · NTT DATA Inc.",
       period: "07/2022 – 02/2023",
-      title: "High-Critical Path Monitoring & Month-End Consolidation",
+      title: "HCPT Monitoring, Month-End DB Activities & Patching",
       shortSummary:
-        "Safeguarded daily and Tuesday HCPT operational windows, month-end financial database closing, customer portal reliability, and post-patch validation.",
+        "Supported Customer Portal operations, monitored daily and Tuesday High-Critical Path Tasks (HCPT), handled month-end database closing checks, and validated patches.",
       image: "assets/case-monthend.jpg",
       imageAlt:
-        "Editorial technical illustration of interlocking architectural blocks aligned along a measured operational horizon",
-      tags: ["HCPT Monitoring", "Month-End Close", "Patch Validation", "SQL"],
+        "Editorial illustration of structured blocks representing steady operational milestones and month-end closing",
+      tags: ["HCPT Monitoring", "Month-End Close", "Patching", "Customer Portal"],
       context:
-        "Enterprise healthcare supply-chain systems required strict SLA adherence during High-Critical Path Task (HCPT) windows, financial month-end closes, and scheduled quality/production patching cycles.",
+        "Focused on operational stability—keeping critical scheduled tasks on time, verifying financial and operational data at month-end close, supporting portal users, and validating environments after patching.",
       pipeline: [
-        { step: "01 · Monitor", label: "Daily & Tuesday HCPT Windows" },
-        { step: "02 · Consolidate", label: "Month-End DB Reconciliation" },
-        { step: "03 · Patch", label: "QA & Production Release Checks" },
-        { step: "04 · Verify", label: "Portal & Financial Completeness" }
+        { step: "Step 01", label: "Daily & Tuesday HCPT Checks" },
+        { step: "Step 02", label: "Month-End DB Consolidation" },
+        { step: "Step 03", label: "QA & Production Patching" },
+        { step: "Step 04", label: "Post-Patch & Portal Checks" }
       ],
       contributions: [
-        "Monitored daily and Tuesday High-Critical Path Tasks (HCPT), resolving batch exceptions swiftly to protect critical SLA schedules.",
-        "Managed month-end database activities including data consolidation, financial and operational reporting, and completeness verification checks.",
-        "Supported and optimized Customer Portal workflows to keep end-user operations uninterrupted.",
-        "Participated in quality and production patching cycles, running post-patch validation tests to guarantee stability and baseline performance."
+        "Trained on and supported the Customer Portal, troubleshooting user issues and helping keep portal workflows running smoothly.",
+        "Monitored daily and Tuesday High-Critical Path Tasks (HCPT) to make sure critical jobs finished on schedule.",
+        "Handled month-end database tasks including data consolidation, reporting, and system checks for accurate month-end closing.",
+        "Assisted with quality and production patching, testing and validating systems afterward to confirm stability."
       ]
     }
   ],
 
   skills: [
     {
+      name: "SQL",
+      category: "data",
+      categoryLabel: "Databases & Reporting",
+      description:
+        "Writing queries, stored procedures, and views; analyzing execution plans and tuning indexes to fix slow queries and jobs."
+    },
+    {
       name: "Alteryx Designer",
       category: "etl",
       categoryLabel: "ETL & Automation",
       description:
-        "Automated multi-source data extraction, cleansing, filtering, joining, exception routing, and repeatable consolidated reporting workflows."
+        "Creating automated workflows to extract, clean, filter, transform, merge, and validate data from databases and external files."
     },
     {
       name: "Automic Automation",
       category: "etl",
       categoryLabel: "ETL & Automation",
       description:
-        "Enterprise workload scheduling, dependency orchestration, job monitoring, and rapid production incident recovery."
+        "Job scheduling, workflow monitoring, and troubleshooting automated batch processes across daily and weekend runs."
     },
     {
-      name: "SSIS & End-to-End ETL",
+      name: "ETL & SSIS",
       category: "etl",
       categoryLabel: "ETL & Automation",
       description:
-        "Extraction, transformation, and loading pipelines moving structured enterprise data cleanly into production and reporting stores."
-    },
-    {
-      name: "SQL Development & Tuning",
-      category: "data",
-      categoryLabel: "Databases & BI",
-      description:
-        "Complex analytical queries, stored procedures, views, execution-plan inspection, and index optimization across environments."
+        "Hands-on work with data extraction, transformation, and loading processes from multiple sources into production and reporting systems."
     },
     {
       name: "DbVisualizer",
       category: "data",
-      categoryLabel: "Databases & BI",
+      categoryLabel: "Databases & Reporting",
       description:
-        "Cross-database inspection, record-level verification, query execution, and data reconciliation during development and support."
+        "Executing SQL queries, inspecting tables, analyzing database records, and checking data accuracy during support and reporting."
     },
     {
-      name: "Power BI & Enterprise Reporting",
+      name: "Power BI",
       category: "data",
-      categoryLabel: "Databases & BI",
+      categoryLabel: "Databases & Reporting",
       description:
-        "Preparing clean, consolidated, audit-ready reporting datasets designed for clear downstream business intelligence."
+        "Supporting enterprise reporting needs with clean, consolidated datasets and reporting familiarity."
     },
     {
       name: "Production Support & HCPT",
       category: "ops",
-      categoryLabel: "Operations & Governance",
+      categoryLabel: "Support & Process",
       description:
-        "Daily, Tuesday HCPT, and weekend production monitoring, month-end database closing, and post-patch system validation."
+        "Daily and weekend job monitoring, High-Critical Path Tasks (HCPT), month-end database activities, and post-patch validation."
     },
     {
-      name: "Data Governance & PMO",
+      name: "Documentation, Access & PMO",
       category: "ops",
-      categoryLabel: "Operations & Governance",
+      categoryLabel: "Support & Process",
       description:
-        "Database and SharePoint access control compliance, audit-ready workflow documentation, and P2 delivery coordination."
+        "Maintaining workflow documentation, managing database and SharePoint access permissions, and participating in P2 project tracking."
     }
   ],
 
   fieldNotes: [
     {
       id: "note-alteryx-exceptions",
-      date: "Practice Note · 01",
-      readTime: "3 min read",
-      topic: "Alteryx & Data Quality",
-      title: "Designing Exception-First Alteryx Workflows for Consolidated Reporting",
+      date: "Work Note · 01",
+      readTime: "2 min read",
+      topic: "Alteryx Designer",
+      title: "Turning Manual Reporting Steps into Repeatable Alteryx Workflows",
       excerpt:
-        "Why treating rejected rows as first-class outputs turns fragile reporting scripts into trustworthy, self-documenting pipelines.",
+        "Practical habits for pulling database tables and external files together, checking missing values, and documenting workflow steps clearly.",
       body: [
-        "When consolidating data from relational databases and external business files, the most dangerous failure mode is not a crashed workflow—it is a workflow that succeeds silently while dropping malformed rows.",
-        "In Alteryx Designer, separating validation rules from transformation logic keeps pipelines readable and easy to maintain. Every merge starts with explicit schema checks, null-key guards, and duplicate detection that split suspect records into a dedicated exception output rather than discarding them.",
-        "Pairing each container with plain-language annotations and a short runbook ensures that any analyst picking up the workflow six months later understands both the business rule and how to investigate an exception file."
+        "Many business reports start out as manual steps—exporting a table from a database, combining it with an external spreadsheet, filtering out invalid rows, and formatting the output every week or month.",
+        "When moving that process into Alteryx Designer, I keep the flow easy to follow: extract each source clearly, apply cleansing and filter rules early, merge the datasets, and add straightforward quality checks to catch missing or unexpected records.",
+        "I also verify final record counts with SQL in DbVisualizer and write down the logic step by step so anyone supporting the workflow later can maintain it easily."
       ],
-      snippet: `-- Quick reconciliation check in DbVisualizer after a consolidated load\nSELECT\n  source_system,\n  COUNT(*) AS loaded_rows,\n  SUM(CASE WHEN primary_key IS NULL THEN 1 ELSE 0 END) AS missing_keys\nFROM reporting.consolidated_snapshot\nWHERE batch_date = CURRENT_DATE\nGROUP BY source_system;`
+      snippet: `-- Checking record counts and missing keys in DbVisualizer\nSELECT\n  source_name,\n  COUNT(*) AS total_records,\n  SUM(CASE WHEN record_id IS NULL THEN 1 ELSE 0 END) AS missing_ids\nFROM reporting_consolidated\nWHERE load_date = CURRENT_DATE\nGROUP BY source_name;`
     },
     {
       id: "note-sql-plans",
-      date: "Practice Note · 02",
-      readTime: "4 min read",
-      topic: "SQL Performance",
-      title: "Reading SQL Execution Plans Before Touching an Index",
+      date: "Work Note · 02",
+      readTime: "2 min read",
+      topic: "SQL & Job Monitoring",
+      title: "Checking Slow Queries and Batch Jobs in Production",
       excerpt:
-        "A calm checklist for diagnosing slow scheduled jobs—starting with predicates, row estimates, and join order before adding storage overhead.",
+        "How reviewing execution plans, simplifying joins, and verifying indexes helps keep scheduled jobs finishing on time.",
       body: [
-        "Slow production jobs often tempt quick fixes, yet adding an index blindly can slow down nightly batch inserts while barely helping the actual bottleneck.",
-        "Before altering schema objects, inspect the actual execution plan: look for full table scans caused by non-sargable functions on filtered columns, implicit data-type conversions across joins, or stale statistics skewing cardinality estimates.",
-        "Often, rewriting a predicate, materializing an intermediate filtered set cleanly inside a stored procedure, or aligning a composite index with the query's filter-then-join order resolves latency without disrupting neighboring workloads."
+        "When a scheduled ETL job or report query starts running slower than usual, the first step is checking where the time is actually being spent rather than guessing.",
+        "By inspecting the SQL execution plan, reviewing how tables are joined, and checking whether the right indexes are being used, it becomes much clearer what is slowing the query down.",
+        "Small, clean adjustments to query structure or indexes—tested carefully before moving to production—often bring batch runtimes back to normal and prevent downstream delays."
       ],
-      snippet: `-- Avoid wrapping indexed date columns in functions:\n-- Slower:  WHERE YEAR(effective_date) = 2026\n-- Faster (index-friendly range predicate):\nWHERE effective_date >= '2026-01-01'\n  AND effective_date <  '2027-01-01';`
+      snippet: `-- Filtering with a direct date range so indexes can be used cleanly\nSELECT account_id, status, updated_date\nFROM member_authorizations\nWHERE updated_date >= '2026-01-01'\n  AND updated_date <  '2026-02-01';`
     },
     {
       id: "note-monthend-close",
-      date: "Practice Note · 03",
-      readTime: "3 min read",
+      date: "Work Note · 03",
+      readTime: "2 min read",
       topic: "Production Operations",
-      title: "Calm Month-End Closing & Post-Patch Validation Checklists",
+      title: "Checklist Habits for Month-End Closing & Post-Patch Checks",
       excerpt:
-        "How repeatable pre-flight checks, HCPT tracking, and post-patch smoke queries keep critical enterprise windows predictable.",
+        "Simple ways to keep HCPT monitoring, month-end database consolidation, and post-patch validation smooth and accurate.",
       body: [
-        "High-Critical Path Tasks (HCPT), month-end financial consolidations, and production patching share one trait: predictability beats heroics every time.",
-        "Before a critical window opens, confirm upstream job dependencies in Automic, verify database access permissions are clean and compliant, and snapshot baseline row counts for key operational tables.",
-        "Once patches or month-end loads complete, run a concise verification suite—checking job completion timestamps, record completeness, and portal query responsiveness—and record sign-off notes so audit trails stay effortless."
+        "Month-end closing windows, Tuesday HCPT schedules, and production patching all depend on steady follow-through and clear checklists.",
+        "Before closing or patching starts, I confirm job schedules and dependencies in Automic, double-check user and database access where needed, and note expected outputs.",
+        "After jobs or patches finish, I run quick validation queries, verify that consolidation and reporting tasks completed without errors, and confirm portal functionality is working properly for end users."
       ],
-      snippet: `-- Post-patch / month-end completeness sanity check\nSELECT\n  job_name,\n  run_status,\n  completed_at\nFROM ops.batch_audit_log\nWHERE window_type IN ('HCPT', 'MONTH_END')\n  AND run_date = CURRENT_DATE\nORDER BY completed_at DESC;`
+      snippet: `-- Quick check to verify scheduled jobs completed cleanly\nSELECT job_name, status, completed_time\nFROM job_run_history\nWHERE run_date = CURRENT_DATE\nORDER BY completed_time DESC;`
     }
   ]
 };

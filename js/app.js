@@ -194,7 +194,7 @@
     if (!item || !drawer) return;
 
     lastFocusedElement = document.activeElement;
-    drawerKicker.textContent = `Case ${item.index} · ${item.client}`;
+    drawerKicker.textContent = `Project ${item.index} · ${item.client}`;
 
     const pipelineHtml = item.pipeline
       .map(
@@ -218,22 +218,22 @@
     drawerBody.innerHTML = `
       <h2 class="drawer__title" id="drawer-title">${escapeHtml(item.title)}</h2>
       <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-muted); margin: 0 0 1.25rem;">
-        Engagement Period: ${escapeHtml(item.period)}
+        Project Period: ${escapeHtml(item.period)}
       </p>
       <div class="drawer__media">
         <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt)}">
       </div>
 
-      <h3 class="drawer__section-title">Operational Context</h3>
+      <h3 class="drawer__section-title">Project Overview</h3>
       <p style="margin: 0; color: var(--ink-secondary);">${escapeHtml(item.context)}</p>
 
-      <h3 class="drawer__section-title">Pipeline Architecture</h3>
+      <h3 class="drawer__section-title">Workflow Steps</h3>
       <div class="pipeline-flow">${pipelineHtml}</div>
 
-      <h3 class="drawer__section-title">Key Contributions</h3>
+      <h3 class="drawer__section-title">Key Responsibilities</h3>
       <ul class="editorial-list">${contributionsHtml}</ul>
 
-      <h3 class="drawer__section-title">Tools &amp; Disciplines</h3>
+      <h3 class="drawer__section-title">Tools Used</h3>
       <div class="tag-row" style="margin-bottom: 0;">${tagsHtml}</div>
     `;
 
