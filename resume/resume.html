@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Padmapriya — Resume | Information Technology Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap"
+    rel="stylesheet"
+  >
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --ink: #1c1b18;
+      --ink-secondary: #3f3c36;
+      --ink-muted: #68635a;
+      --accent: #9a4a2e;
+      --slate: #2f5d50;
+      --rule: #d8d1c4;
+      --tint: #f8f5ef;
+      --font-serif: 'Newsreader', Georgia, 'Liberation Serif', serif;
+      --font-sans: 'DM Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Liberation Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: #ffffff;
+      font-size: 9.4pt;
+      line-height: 1.48;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm 15.5mm 11.5mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .page--first {
+      page-break-after: always;
+      break-after: page;
+    }
+
+    /* Top Accent Bar */
+    .top-rule {
+      height: 3px;
+      background: var(--ink);
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .top-rule::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 68px;
+      height: 3px;
+      background: var(--accent);
+    }
+
+    /* Header Masthead */
+    .header {
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 5px;
+    }
+
+    .name {
+      font-family: var(--font-serif);
+      font-size: 24pt;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .role-title {
+      font-family: var(--font-sans);
+      font-size: 10pt;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.01em;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 3px 12px;
+      font-size: 8.3pt;
+      color: var(--ink-secondary);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 7.2pt;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .contact-link {
+      color: var(--ink);
+      border-bottom: 0.5px solid var(--rule);
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 10px;
+    }
+
+    .section--last {
+      margin-bottom: 0;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 7.8pt;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-bottom: 3.5px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 6.5px;
+    }
+
+    .summary-text {
+      color: var(--ink-secondary);
+      font-size: 8.75pt;
+      line-height: 1.44;
+      text-align: left;
+    }
+
+    /* Technical Skills Grid */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--tint);
+      border: 1px solid var(--rule);
+    }
+
+    .skills-table tr {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .skills-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .skills-table th {
+      width: 26%;
+      text-align: left;
+      vertical-align: top;
+      padding: 4.5px 8px;
+      font-size: 8.2pt;
+      font-weight: 600;
+      color: var(--ink);
+      border-right: 1px solid var(--rule);
+      background: #f2ede3;
+    }
+
+    .skills-table td {
+      padding: 4.5px 9px;
+      font-size: 8.3pt;
+      color: var(--ink-secondary);
+      line-height: 1.38;
+    }
+
+    /* Experience Entries */
+    .role-block {
+      margin-bottom: 9px;
+    }
+
+    .role-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 1.5px;
+    }
+
+    .role-name {
+      font-family: var(--font-serif);
+      font-size: 11.4pt;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .role-period {
+      font-family: var(--font-mono);
+      font-size: 8pt;
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .role-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 4px;
+      font-size: 8.5pt;
+    }
+
+    .role-org {
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    .role-meta {
+      font-size: 8pt;
+      color: var(--ink-muted);
+    }
+
+    .bullet-list {
+      list-style: none;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 11px;
+      font-size: 8.55pt;
+      line-height: 1.38;
+      color: var(--ink-secondary);
+    }
+
+    .bullet-list li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Page 2 Running Header */
+    .page2-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 7px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 14px;
+    }
+
+    .page2-header__name {
+      font-family: var(--font-serif);
+      font-size: 12pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .page2-header__meta {
+      font-family: var(--font-mono);
+      font-size: 7.5pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* Project Highlights Cards on Page 2 */
+    .highlights-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .highlight-card {
+      background: var(--tint);
+      border: 1px solid var(--rule);
+      border-left: 2.5px solid var(--accent);
+      padding: 9.5px 12px;
+    }
+
+    .highlight-card__top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 3.5px;
+    }
+
+    .highlight-card__title {
+      font-size: 9.4pt;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .highlight-card__client {
+      font-family: var(--font-mono);
+      font-size: 7.6pt;
+      color: var(--slate);
+      white-space: nowrap;
+    }
+
+    .highlight-card__text {
+      font-size: 8.7pt;
+      color: var(--ink-secondary);
+      line-height: 1.46;
+      margin-bottom: 4.5px;
+    }
+
+    .highlight-card__tools {
+      font-family: var(--font-mono);
+      font-size: 7.6pt;
+      color: var(--ink-muted);
+    }
+
+    /* Two-column lower blocks on Page 2 */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .info-box {
+      border: 1px solid var(--rule);
+      padding: 10px 12px;
+      background: #ffffff;
+    }
+
+    .info-box__title {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .info-box__sub {
+      font-size: 8.5pt;
+      color: var(--ink-secondary);
+      line-height: 1.46;
+    }
+
+    .profile-links-box {
+      background: var(--tint);
+      border: 1px solid var(--rule);
+      padding: 10px 12px;
+      display: grid;
+      grid-template-columns: 1.05fr 1.6fr 0.85fr;
+      gap: 10px;
+    }
+
+    .profile-link-item__label {
+      font-family: var(--font-mono);
+      font-size: 7.2pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .profile-link-item__val {
+      font-size: 8.2pt;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    /* Page Footer */
+    .page-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 7.4pt;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       PAGE 1 OF 2
+       ====================================================================== -->
+  <div class="page page--first">
+    <div class="top-rule"></div>
+
+    <header class="header">
+      <div class="header-top">
+        <h1 class="name">Padmapriya</h1>
+        <div class="role-title">Information Technology Analyst &nbsp;·&nbsp; SQL, Alteryx &amp; ETL</div>
+      </div>
+      <div class="contact-strip">
+        <span class="contact-item">
+          <span class="contact-label">Location</span>
+          <span>Bengaluru, India</span>
+        </span>
+        <span class="contact-item">
+          <span class="contact-label">Email</span>
+          <a class="contact-link" href="mailto:padmapriya.analyst@gmail.com">padmapriya.analyst@gmail.com</a>
+        </span>
+        <span class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a class="contact-link" href="https://www.linkedin.com/in/padmapriya-vasudevan-368ab4450">linkedin.com/in/padmapriya-vasudevan-368ab4450</a>
+        </span>
+        <span class="contact-item">
+          <span class="contact-label">Portfolio</span>
+          <a class="contact-link" href="https://padmaspace.github.io/Profile/">padmaspace.github.io/Profile</a>
+        </span>
+      </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="section">
+      <h2 class="section-heading">Professional Summary</h2>
+      <p class="summary-text">
+        IT professional with 4 years of experience at NTT DATA Inc. in SQL development, workload automation, data processing,
+        and enterprise production support. Hands-on expertise in SQL querying, database analysis, stored procedures, job scheduling,
+        and workflow monitoring using Automic Automation. Practical experience in data integration, ETL processes, and workflow
+        automation using Alteryx Designer, along with database querying and record validation through DbVisualizer. Proven ability
+        to automate manual reporting processes, improve data accuracy, troubleshoot production issues, and support enterprise
+        reporting and governance requirements in fast-paced environments.
+      </p>
+    </section>
+
+    <!-- Core Technical Skills -->
+    <section class="section">
+      <h2 class="section-heading">Technical Skills &amp; Tools</h2>
+      <table class="skills-table">
+        <tr>
+          <th>ETL &amp; Automation</th>
+          <td>Alteryx Designer, Automic Automation, SSIS, End-to-End ETL Workflows, Multi-Source Data Consolidation</td>
+        </tr>
+        <tr>
+          <th>Databases &amp; SQL</th>
+          <td>SQL Querying, Stored Procedures, Views, Execution Plan Analysis, Index Optimization, DbVisualizer</td>
+        </tr>
+        <tr>
+          <th>Reporting &amp; Quality</th>
+          <td>Power BI, Business Reporting Datasets, Data Cleansing &amp; Filtering, Quality Checks &amp; Exception Handling</td>
+        </tr>
+        <tr>
+          <th>Operations &amp; Support</th>
+          <td>Daily &amp; Weekend Production Support, HCPT Monitoring, Month-End DB Closing, QA &amp; Prod Patching, Access Control (DB &amp; SharePoint), Technical Documentation, PMO / P2 Support</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Professional Experience (Part 1) -->
+    <section class="section section--last">
+      <h2 class="section-heading">Professional Experience</h2>
+
+      <!-- Role 1: BCBSNC -->
+      <article class="role-block">
+        <div class="role-header">
+          <h3 class="role-name">Information Technology Analyst</h3>
+          <span class="role-period">01/2026 – Present</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-org">NTT DATA Inc. &nbsp;·&nbsp; Client: BCBSNC</span>
+          <span class="role-meta">Bengaluru, India</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Developed automated workflows using Alteryx Designer to reduce repetitive manual data processing efforts.</li>
+          <li>Extracted data from relational databases and external files to support regular business reporting.</li>
+          <li>Performed data cleansing, filtering, and transformation using Alteryx Designer tools.</li>
+          <li>Created workflows to merge data from multiple sources and generate consolidated reporting datasets.</li>
+          <li>Validated data accuracy through structured quality checks and exception handling before delivery.</li>
+          <li>Used DbVisualizer to execute SQL queries, inspect tables, and analyze database records.</li>
+          <li>Documented workflow logic and step-by-step process notes for ongoing maintenance and knowledge sharing.</li>
+        </ul>
+      </article>
+
+      <!-- Role 2: AvMed -->
+      <article class="role-block">
+        <div class="role-header">
+          <h3 class="role-name">Information Technology Analyst</h3>
+          <span class="role-period">02/2023 – 12/2025</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-org">NTT DATA Inc. &nbsp;·&nbsp; Client: AvMed</span>
+          <span class="role-meta">Bengaluru, India</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Designed and optimized SQL queries, created stored procedures, views, reporting, and application workflows across multiple environments.</li>
+          <li>Collaborated with ETL teams to develop and monitor end-to-end automated data job workflows for efficient extraction, transformation, and loading into production systems.</li>
+          <li>Acted as a primary point of contact for users experiencing issues with authorization, referrals, or application-related concerns, providing timely resolutions to minimize disruption.</li>
+          <li>Maintained data accuracy and consistency through job monitoring, validation checks, and troubleshooting across platforms, including daily and weekend production support.</li>
+          <li>Identified and resolved performance issues in slow-running queries and batch jobs by analyzing execution plans and optimizing indexes and query structure.</li>
+          <li>Created and maintained technical documentation for solutions, workflows, and database changes supporting operational continuity and audit readiness.</li>
+          <li>Managed database and SharePoint access controls—granting and revoking permissions in compliance with organizational security and governance policies.</li>
+          <li>Participated in P2 project activities across planning, execution, and monitoring to help meet deliverables within scope, time, and budget.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <span>Padmapriya &nbsp;·&nbsp; padmapriya.analyst@gmail.com</span>
+      <span>Page 1 of 2</span>
+    </footer>
+  </div>
+
+  <!-- ======================================================================
+       PAGE 2 OF 2
+       ====================================================================== -->
+  <div class="page">
+    <div class="page2-header">
+      <span class="page2-header__name">Padmapriya</span>
+      <span class="page2-header__meta">Information Technology Analyst &nbsp;·&nbsp; Resume (Continued)</span>
+    </div>
+
+    <!-- Professional Experience (Continued) -->
+    <section class="section">
+      <h2 class="section-heading">Professional Experience (Continued)</h2>
+
+      <!-- Role 3: Owens and Minor -->
+      <article class="role-block">
+        <div class="role-header">
+          <h3 class="role-name">Information Technology Senior Associate</h3>
+          <span class="role-period">07/2022 – 02/2023</span>
+        </div>
+        <div class="role-sub">
+          <span class="role-org">NTT DATA Inc. &nbsp;·&nbsp; Client: Owens and Minor</span>
+          <span class="role-meta">Bengaluru, India</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Trained in the use and management of the Customer Portal, providing user support and helping optimize portal functionalities for a smooth user experience.</li>
+          <li>Performed daily and Tuesday monitoring of High-Critical Path Tasks (HCPT), ensuring critical jobs completed on time and addressing issues promptly during monitoring windows.</li>
+          <li>Managed month-end database activities including data consolidation, reporting, and system checks to ensure the accuracy and completeness of financial and operational data for month-end closing.</li>
+          <li>Involved in quality and production patching activities, ensuring patches were applied accurately and systems were tested and validated post-patch to preserve stability and performance.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Selected Client Project Highlights -->
+    <section class="section">
+      <h2 class="section-heading">Selected Client Project Highlights</h2>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-card__top">
+            <span class="highlight-card__title">Alteryx Workflow Automation &amp; Multi-Source Reporting</span>
+            <span class="highlight-card__client">BCBSNC · 2026</span>
+          </div>
+          <p class="highlight-card__text">
+            Replaced manual reporting preparation with repeatable Alteryx Designer workflows that extract from relational databases
+            and external files, cleanse and merge datasets, handle exceptions, and pass SQL record verification in DbVisualizer.
+          </p>
+          <div class="highlight-card__tools">Tools: Alteryx Designer · DbVisualizer · SQL · Workflow Documentation</div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-card__top">
+            <span class="highlight-card__title">SQL Optimization, Automated ETL Monitoring &amp; Access Governance</span>
+            <span class="highlight-card__client">AvMed · 2023–2025</span>
+          </div>
+          <p class="highlight-card__text">
+            Supported multi-environment SQL development (stored procedures, views, execution-plan &amp; index tuning) alongside
+            Automic job monitoring, daily/weekend production support, user issue resolution, and compliant DB/SharePoint access management.
+          </p>
+          <div class="highlight-card__tools">Tools: SQL · Automic Automation · SSIS · ETL · SharePoint Access Control</div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-card__top">
+            <span class="highlight-card__title">HCPT Operations, Month-End Database Closing &amp; Patch Validation</span>
+            <span class="highlight-card__client">Owens and Minor · 2022–2023</span>
+          </div>
+          <p class="highlight-card__text">
+            Tracked daily and Tuesday High-Critical Path Tasks, executed month-end database consolidation and completeness checks,
+            assisted Customer Portal users, and verified system stability following QA and production patching cycles.
+          </p>
+          <div class="highlight-card__tools">Tools: SQL · HCPT Monitoring · Month-End Reporting · Customer Portal</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certification & Operational Strengths -->
+    <section class="section">
+      <h2 class="section-heading">Certification &amp; Core Strengths</h2>
+      <div class="two-col">
+        <div class="info-box">
+          <div class="info-box__title">SQL for Data Analytics</div>
+          <div class="info-box__sub">
+            <strong>Udemy</strong> · Certificate of Completion<br>
+            Focused on practical SQL querying, data filtering, aggregations, joins, and analytical reporting techniques.
+          </div>
+        </div>
+        <div class="info-box">
+          <div class="info-box__title">Operational &amp; Team Strengths</div>
+          <div class="info-box__sub">
+            Data accuracy &amp; exception handling · Clear workflow documentation · Daily &amp; weekend production support ·
+            Audit readiness &amp; security compliance · Cross-team ETL collaboration.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Languages & Additional Information -->
+    <section class="section">
+      <h2 class="section-heading">Languages &amp; Personal Details</h2>
+      <div class="two-col">
+        <div class="info-box">
+          <div class="info-box__title">Languages Known</div>
+          <div class="info-box__sub">English (Professional) &nbsp;·&nbsp; Tamil &nbsp;·&nbsp; Telugu</div>
+        </div>
+        <div class="info-box">
+          <div class="info-box__title">Location &amp; Experience</div>
+          <div class="info-box__sub">Bengaluru, India &nbsp;·&nbsp; 4 Years Total IT Experience (NTT DATA Inc.)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Profiles -->
+    <section class="section section--last">
+      <h2 class="section-heading">Portfolio &amp; Professional Profiles</h2>
+      <div class="profile-links-box">
+        <div>
+          <div class="profile-link-item__label">Portfolio Website</div>
+          <a class="profile-link-item__val" href="https://padmaspace.github.io/Profile/">padmaspace.github.io/Profile</a>
+        </div>
+        <div>
+          <div class="profile-link-item__label">LinkedIn</div>
+          <a class="profile-link-item__val" href="https://www.linkedin.com/in/padmapriya-vasudevan-368ab4450">linkedin.com/in/padmapriya-vasudevan-368ab4450</a>
+        </div>
+        <div>
+          <div class="profile-link-item__label">GitHub</div>
+          <a class="profile-link-item__val" href="https://github.com/padmaSpace">github.com/padmaSpace</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Padmapriya &nbsp;·&nbsp; padmapriya.analyst@gmail.com</span>
+      <span>Page 2 of 2</span>
+    </footer>
+  </div>
+
+</body>
+</html>

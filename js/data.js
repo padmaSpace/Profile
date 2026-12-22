@@ -7,16 +7,16 @@
 
 window.PORTFOLIO_DATA = {
   profile: {
-    name: "Padma",
+    name: "Padmapriya",
     role: "Information Technology Analyst",
     location: "Bengaluru, India",
     availability: "Open to SQL, ETL, Alteryx & Production Support roles",
+    email: "padmapriya.analyst@gmail.com",
+    linkedinUrl: "https://www.linkedin.com/in/padmapriya-vasudevan-368ab4450",
     githubUrl: "https://github.com/padmaSpace",
     githubHandle: "@padmaSpace",
-    // Add your email & LinkedIn URL below whenever you're ready:
-    email: "",
-    linkedinUrl: "",
-    education: null // e.g. { degree: "B.Sc / B.Tech", institution: "...", period: "..." }
+    resumeUrl: "assets/Padmapriya_Resume.pdf",
+    education: null
   },
 
   caseStudies: [
